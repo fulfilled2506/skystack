@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "SkyStack",
+    "CFBundleName": "SkyStack"
+  },
+  "android": {
+    "app_name": "SkyStack"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "SkyStack",
+    "slug": "skystack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "skystack",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A0B2E"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.skystack.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleAllowMixedLocalizations": true
+      }
+    },
+    "android": {
+      "package": "com.skystack.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#1A0B2E",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "backgroundColor": "#1A0B2E",
+      "name": "SkyStack",
+      "shortName": "SkyStack",
+      "description": "Tap. Stack. Perfect. A global hypercasual stacking game.",
+      "themeColor": "#1A0B2E",
+      "lang": "en"
+    },
+    "plugins": [
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": ["en", "ko", "ja", "zh-Hans", "es", "pt", "ar", "de", "fr", "hi", "id", "vi", "ru", "tr"],
+            "android": ["en", "ko", "ja", "zh", "es", "pt", "ar", "de", "fr", "hi", "id", "vi", "ru", "tr"]
+          }
+        }
+      ]
+    ],
+    "locales": {
+      "en": "./store/locales/en.json",
+      "ko": "./store/locales/ko.json",
+      "ja": "./store/locales/ja.json",
+      "zh": "./store/locales/zh.json",
+      "es": "./store/locales/es.json",
+      "pt": "./store/locales/pt.json",
+      "ar": "./store/locales/ar.json"
+    }
+  }
+}
